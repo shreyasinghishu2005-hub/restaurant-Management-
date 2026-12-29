@@ -3,10 +3,14 @@ import { APP_GUARD } from '@nestjs/core';
 import { AuditModule } from './common/audit.module';
 import { AuthGuard } from './common/auth.guard';
 import { AuthModule } from './modules/auth/auth.module';
+import { BillingModule } from './modules/billing/billing.module';
+import { InventoryModule } from './modules/inventory/inventory.module';
+import { KdsModule } from './modules/kds/kds.module';
 import { MenuModule } from './modules/menu/menu.module';
 import { OrdersModule } from './modules/orders/orders.module';
 import { RealtimeModule } from './modules/realtime/realtime.module';
 import { RestaurantsModule } from './modules/restaurants/restaurants.module';
+import { SuppliersModule } from './modules/suppliers/suppliers.module';
 import { TablesModule } from './modules/tables/tables.module';
 import { PrismaModule } from './prisma/prisma.module';
 
@@ -20,6 +24,10 @@ import { PrismaModule } from './prisma/prisma.module';
     MenuModule,
     TablesModule,
     OrdersModule,
+    KdsModule,
+    BillingModule,
+    InventoryModule,
+    SuppliersModule,
   ],
   providers: [
     {
