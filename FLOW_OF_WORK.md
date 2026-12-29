@@ -41,8 +41,8 @@ Each phase is built, verified, and committed sequentially to `shreyasinghishu200
 | Step | Task Name | Scope & Deliverables | Status |
 |------|-----------|----------------------|--------|
 | **Step 1** | Architecture Blueprint & Flow of Work | Repo initialization, `README.md`, `FLOW_OF_WORK.md`, `documentation/*`, `docker-compose.yml` | Completed |
-| **Step 2** | Database Schema, Multi-Tenant Auth & RBAC | Prisma schema (30+ tables with `restaurantId`/`branchId` isolation), JWT auth, 9-role + Customer RBAC, Audit Interceptor, realistic seed | In Progress |
-| **Step 3** | Menu, Tables, QR & Order Lifecycle + WebSockets | Categories/items/variants/add-ons/combos, floor plan (7 statuses, transfer/merge/QR), 5 order types, split/merge orders, live WebSocket gateway | Pending |
+| **Step 2** | Database Schema, Multi-Tenant Auth & RBAC | Prisma schema (30+ tables with `restaurantId`/`branchId` isolation), JWT auth, 9-role + Customer RBAC, Audit Interceptor, realistic seed | Completed |
+| **Step 3** | Menu, Tables, QR & Order Lifecycle + WebSockets | Categories/items/variants/add-ons/combos, floor plan (7 statuses, transfer/merge/QR), 5 order types, split/merge orders, live WebSocket gateway | In Progress |
 | **Step 4** | KDS, Billing/GST, Recipe BOM Auto-Deduction & Suppliers | Station KDS tickets, GST invoices, split payments, refunds, daily cash reconciliation, automatic recipe BOM stock deduction, POs & price compare | Pending |
 | **Step 5** | Staff HR, CRM, Finance P&L, Reports, AI & SaaS Panel | Attendance/shifts/salary/leaves/tasks, CRM loyalty/coupons/feedback, expenses & Net Profit P&L, AI forecast, WhatsApp simulator, Super Admin SaaS + Jest tests | Pending |
 | **Step 6** | Glassmorphism Floral-Plate UI & Customer Portal | Signature frosted glass + downward flower-plates backdrop (`FlowerPlatesBackdrop`), unified auth, consumer website & table QR ordering flow | Pending |
