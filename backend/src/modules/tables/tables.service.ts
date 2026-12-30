@@ -191,7 +191,7 @@ export class TablesService {
     return { message: `Merged ${secondary.tableNumber} into ${primary.tableNumber}` };
   }
 
-  async getTableQr(restaurantId: string, id: string, origin = 'http://127.0.0.1:3000') {
+  async getTableQr(restaurantId: string, id: string, origin = 'http://127.0.0.1:3001') {
     const table = await this.prisma.diningTable.findFirst({
       where: { id, restaurantId },
       include: { branch: true, restaurant: true },

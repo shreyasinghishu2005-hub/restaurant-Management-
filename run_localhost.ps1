@@ -37,11 +37,11 @@ if (-not (Test-Path "frontend\.next\BUILD_ID")) {
     npm --prefix frontend run build
 }
 
-Write-Host "Starting Smart RMS Backend API on http://127.0.0.1:4000/api (Swagger: /api/docs)..."
+Write-Host "Starting Smart RMS Backend API on http://127.0.0.1:4001/api (Swagger: /api/docs)..."
 $backendProc = Start-Process -FilePath "node" -ArgumentList "--env-file=.env","dist/src/main.js" -WorkingDirectory "$PSScriptRoot\backend" -PassThru -NoNewWindow
 
 try {
-    Write-Host "Starting Smart RMS Frontend on http://127.0.0.1:3000 ..."
+    Write-Host "Starting Smart RMS Frontend on http://127.0.0.1:3001 ..."
     npm --prefix frontend run start
 }
 finally {

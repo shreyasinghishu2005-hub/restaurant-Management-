@@ -59,9 +59,9 @@ See [FLOW_OF_WORK.md](./FLOW_OF_WORK.md) for the complete operational workflow a
 ```powershell
 .\run_localhost.ps1
 ```
-- **Frontend UI:** `http://127.0.0.1:3000`
-- **Backend API:** `http://127.0.0.1:4000/api`
-- **API Docs (Swagger):** `http://127.0.0.1:4000/api/docs`
+- **Frontend UI:** `http://127.0.0.1:3001`
+- **Backend API:** `http://127.0.0.1:4001/api`
+- **API Docs (Swagger):** `http://127.0.0.1:4001/api/docs`
 
 ### Docker Production Stack (PostgreSQL + Redis)
 ```bash
