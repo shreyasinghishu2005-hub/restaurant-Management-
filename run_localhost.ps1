@@ -15,7 +15,7 @@ if (-not (Test-Path "backend\node_modules")) {
     npm --prefix backend install
 }
 
-if (-not (Test-Path "backend\dist\main.js")) {
+if (-not (Test-Path "backend\dist\src\main.js")) {
     Write-Host "Generating Prisma client and building backend..."
     npm --prefix backend run prisma:generate
     npm --prefix backend run build
@@ -38,7 +38,7 @@ if (-not (Test-Path "frontend\.next\BUILD_ID")) {
 }
 
 Write-Host "Starting Smart RMS Backend API on http://127.0.0.1:4000/api (Swagger: /api/docs)..."
-$backendProc = Start-Process -FilePath "node" -ArgumentList "dist/main.js" -WorkingDirectory "$PSScriptRoot\backend" -PassThru -NoNewWindow
+$backendProc = Start-Process -FilePath "node" -ArgumentList "--env-file=.env","dist/src/main.js" -WorkingDirectory "$PSScriptRoot\backend" -PassThru -NoNewWindow
 
 try {
     Write-Host "Starting Smart RMS Frontend on http://127.0.0.1:3000 ..."
