@@ -67,3 +67,20 @@ See [FLOW_OF_WORK.md](./FLOW_OF_WORK.md) for the complete operational workflow a
 ```bash
 docker compose up --build
 ```
+
+---
+
+## 6. Demo Accounts (Password: `password123`)
+
+| Role | Email | Default Workspace |
+|------|-------|-------------------|
+| **Owner** | `owner@petalandplate.in` | `/dashboard` |
+| **Admin** | `admin@petalandplate.in` | `/dashboard` |
+| **Manager** | `manager@petalandplate.in` | `/dashboard` |
+| **Cashier (POS)** | `cashier@petalandplate.in` | `/pos` |
+| **Waiter / Staff** | `waiter@petalandplate.in` | `/waiter` |
+| **Chef (KDS)** | `chef@petalandplate.in` | `/kds` |
+| **Inventory Manager** | `inventory@petalandplate.in` | `/inventory` |
+| **Delivery Staff** | `delivery@petalandplate.in` | `/orders` |
+| **Consumer / Customer** | `customer@petalandplate.in` | `/customer` |
+| **SaaS Super Admin** | `superadmin@smartrms.io` | `/super-admin` |
